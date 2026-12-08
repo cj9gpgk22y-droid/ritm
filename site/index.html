@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f6f3eb" />
+    <meta name="description" content="Ритм — простой планировщик задач и фокуса на день." />
+    <title>Ритм — спокойный план на день</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <a class="wordmark" href="#top" aria-label="Ритм — на главную"><span class="mark">р.</span><span>ритм</span></a>
+        <div class="side-label">РАБОЧЕЕ ПРОСТРАНСТВО</div>
+        <nav class="side-nav" aria-label="Разделы">
+          <a class="nav-link active" href="#today"><span class="nav-icon">◷</span>Мой день<span class="nav-count" id="nav-count">0</span></a>
+          <a class="nav-link" href="#focus"><span class="nav-icon">◎</span>Фокус</a>
+        </nav>
+        <div class="sidebar-bottom">
+          <div class="quote-card"><span class="quote-spark">✳</span><p>Маленький шаг<br />тоже движение.</p><span>НАПОМИНАНИЕ ДНЯ</span></div>
+          <a class="creator" href="https://cj9gpgk22y-droid.github.io/" target="_blank" rel="noreferrer"><span class="avatar">z</span><span><b>zitraez</b><small>автор проекта</small></span><span class="creator-arrow">↗</span></a>
+        </div>
+      </aside>
+
+      <main class="main" id="top">
+        <header class="topline"><span class="breadcrumb">МОЁ ПРОСТРАНСТВО <i>/</i> МОЙ ДЕНЬ</span><span class="date-chip"><span class="date-dot"></span><span id="today-date"></span></span></header>
+        <section class="greeting" id="today">
+          <div><p class="eyebrow">ТВОЙ ТЕМП · ТВОИ ПРАВИЛА</p><h1>Привет, <em>zitraez.</em></h1><p class="subhead">Не обязательно успеть всё. Достаточно начать с важного.</p></div>
+          <div class="sun-mark" aria-hidden="true"><span></span><i></i><b></b></div>
+        </section>
+
+        <section class="overview" aria-label="Итоги дня">
+          <article class="overview-card task-overview"><div class="card-caption">ЗАДАЧИ НА СЕГОДНЯ <span class="caption-icon">↗</span></div><div class="task-total"><strong id="task-total">0</strong><span>задач<br />в плане</span></div><div class="progress-line"><span id="task-progress"></span></div><div class="progress-label"><span id="progress-copy">Начни с одной</span><span id="progress-count">0 / 0</span></div></article>
+          <article class="overview-card focus-overview" id="focus"><div class="card-caption">СЕССИЯ ФОКУСА <span class="caption-icon">↗</span></div><div class="focus-info"><div class="focus-ring"><div class="ring-inner"><span id="timer">25:00</span><small>МИНУТ</small></div></div><div class="focus-copy"><strong>Одно дело за раз</strong><span>Убери лишнее и<br />побудь в моменте.</span><div class="timer-controls"><button id="timer-toggle" class="timer-button" aria-label="Запустить таймер">▶ <span>Начать</span></button><button id="timer-reset" class="reset-button" aria-label="Сбросить таймер">↺</button></div></div></div></article>
+          <article class="overview-card note-overview"><div class="note-top"><span class="note-star">✳</span><span class="card-caption">НАСТРОЙ НА ДЕНЬ</span></div><p>«Тихая последовательность сильнее редких рывков».</p><span class="note-author">— заметка для себя</span><div class="note-decoration" aria-hidden="true">〰</div></article>
+        </section>
+
+        <section class="tasks-section" aria-labelledby="tasks-heading">
+          <div class="section-heading"><div><p class="eyebrow">СПОКОЙНО И ПО ПОРЯДКУ</p><h2 id="tasks-heading">План на день <span id="heading-count">0</span></h2></div><button id="clear-done" class="text-button" type="button">Убрать выполненные <span>↗</span></button></div>
+          <div class="task-panel"><div class="task-list" id="task-list" aria-live="polite"></div><form class="add-task" id="add-task"><span class="add-plus">＋</span><label class="visually-hidden" for="task-input">Новая задача</label><input id="task-input" maxlength="90" placeholder="Добавить задачу на сегодня…" autocomplete="off" /><button type="submit">Добавить <span>↗</span></button></form></div>
+          <footer class="page-footer"><span>СОЗДАНО, ЧТОБЫ ДЕЛАТЬ ЧУТЬ МЕНЬШЕ — И УСПЕВАТЬ ГЛАВНОЕ</span><span>РИ́ТМ © 2026</span></footer>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
